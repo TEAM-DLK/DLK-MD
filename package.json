@@ -20,7 +20,7 @@
   "homepage": "https://github.com/TEAM-DLK/DLK-MD#readme",
   "dependencies": {
     "@adiwajshing/baileys": "git+https://github.com/TEAM-DLK/Baileys.git",
-    "@whiskeysockets/baileys": "6.0.0",
+    "@whiskeysockets/baileys": "6.7.22",
     "@adiwajshing/keyed-db": "0.2.4",
     "acrcloud": "1.4.0",
     "awesome-phonenumber": "5.3.0",
